@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">ActiveDay</string>
+
+    <string name="action_add_schedule">Agregar horario</string>
+    <string name="action_delete_schedule">Eliminar horario</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_ok">Aceptar</string>
+
+    <string name="schedule_list_empty">Aún no hay horarios configurados. Toca + para crear uno.</string>
+    <string name="schedule_summary">Ejercicio %1$d min cada %2$d min</string>
+
+    <string name="edit_title_new">Nuevo horario</string>
+    <string name="edit_title_edit">Editar horario</string>
+    <string name="edit_label_name">Nombre (opcional)</string>
+    <string name="edit_label_days">Días</string>
+    <string name="edit_start_time">Inicio: %1$s</string>
+    <string name="edit_end_time">Fin: %1$s</string>
+    <string name="edit_work_interval">Esperar antes de ejercicio (min)</string>
+    <string name="edit_exercise_duration">Duración del ejercicio (min)</string>
+
+    <string name="channel_exercise_name">Recordatorios de ejercicio</string>
+    <string name="channel_exercise_description">Avisa cuando toca hacer ejercicio</string>
+    <string name="channel_rest_name">Recordatorios de descanso</string>
+    <string name="channel_rest_description">Avisa cuando termina el tiempo de ejercicio</string>
+
+    <string name="notification_exercise_title">%1$s: ¡hora de ejercicio!</string>
+    <string name="notification_exercise_text">Muévete durante %1$d minutos</string>
+    <string name="notification_action_stop">Detener</string>
+    <string name="notification_rest_title">¡Buen trabajo!</string>
+    <string name="notification_rest_text">Se acabó el tiempo de ejercicio de %1$s. Puedes descansar.</string>
+</resources>
