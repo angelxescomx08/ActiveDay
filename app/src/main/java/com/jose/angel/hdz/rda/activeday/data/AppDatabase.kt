@@ -5,9 +5,21 @@ import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
 
-@Database(entities = [ExerciseSchedule::class], version = 1, exportSchema = false)
+@Database(
+    entities = [
+        ExerciseSchedule::class,
+        BudgetSettings::class,
+        BudgetPeriod::class,
+        BudgetExpense::class,
+        Note::class,
+    ],
+    version = 2,
+    exportSchema = false,
+)
 abstract class AppDatabase : RoomDatabase() {
     abstract fun scheduleDao(): ScheduleDao
+    abstract fun budgetDao(): BudgetDao
+    abstract fun noteDao(): NoteDao
 
     companion object {
         @Volatile
@@ -19,7 +31,9 @@ abstract class AppDatabase : RoomDatabase() {
                     context.applicationContext,
                     AppDatabase::class.java,
                     "active_day.db",
-                ).build().also { instance = it }
+                )
+                    .fallbackToDestructiveMigration(dropAllTables = true)
+                    .build().also { instance = it }
             }
     }
 }
